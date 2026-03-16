@@ -1,0 +1,15 @@
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\StripeAnalytics.Application.csproj.AssemblyReference.cache
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\StripeAnalytics.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\StripeAnalytics.Application.AssemblyInfoInputs.cache
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\StripeAnalytics.Application.AssemblyInfo.cs
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\StripeAnalytics.Application.csproj.CoreCompileInputs.cache
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\bin\Debug\net10.0\StripeAnalytics.Application.deps.json
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\bin\Debug\net10.0\StripeAnalytics.Application.dll
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\bin\Debug\net10.0\StripeAnalytics.Application.pdb
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\bin\Debug\net10.0\StripeAnalytics.Domain.dll
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\bin\Debug\net10.0\StripeAnalytics.Domain.pdb
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\StripeAn.896DF080.Up2Date
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\StripeAnalytics.Application.dll
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\refint\StripeAnalytics.Application.dll
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\StripeAnalytics.Application.pdb
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Application\obj\Debug\net10.0\ref\StripeAnalytics.Application.dll

@@ -1,0 +1,17 @@
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\bin\Debug\net10.0\StripeAnalytics.Infrastructure.deps.json
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\bin\Debug\net10.0\StripeAnalytics.Infrastructure.dll
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\bin\Debug\net10.0\StripeAnalytics.Infrastructure.pdb
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\bin\Debug\net10.0\StripeAnalytics.Application.dll
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\bin\Debug\net10.0\StripeAnalytics.Domain.dll
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\bin\Debug\net10.0\StripeAnalytics.Domain.pdb
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\bin\Debug\net10.0\StripeAnalytics.Application.pdb
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\StripeAnalytics.Infrastructure.csproj.AssemblyReference.cache
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\StripeAnalytics.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\StripeAnalytics.Infrastructure.AssemblyInfoInputs.cache
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\StripeAnalytics.Infrastructure.AssemblyInfo.cs
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\StripeAnalytics.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\StripeAn.36A20FA6.Up2Date
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\StripeAnalytics.Infrastructure.dll
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\refint\StripeAnalytics.Infrastructure.dll
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\StripeAnalytics.Infrastructure.pdb
+C:\Stripe Analytics\Stripe-Analytics\src\StripeAnalytics.Infrastructure\obj\Debug\net10.0\ref\StripeAnalytics.Infrastructure.dll

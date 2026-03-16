@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: stripe_db
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=Your_Password123!
+    ports:
+      - "1433:1433"
+    volumes:
+      - sql_data:/var/opt/mssql
+
+  api:
+    build:
+      context: .
+      dockerfile: src/StripeAnalytics.Api/Dockerfile
+    container_name: stripe_api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Server=db;Database=StripeAnalyticsDb;User=sa;Password=Your_Password123!;TrustServerCertificate=True;
+    ports:
+      - "5000:8080"
+    depends_on:
+      - db
+
+  frontend:
+    build:
+      context: ./frontend/stripe-analytics-dashboard
+      dockerfile: Dockerfile
+    container_name: stripe_frontend
+    ports:
+      - "4200:80"
+    depends_on:
+      - api
+
+volumes:
+  sql_data:
